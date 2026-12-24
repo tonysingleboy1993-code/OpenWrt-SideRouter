@@ -1,0 +1,24 @@
+# Build outputs
+build/
+dist/
+.tmp-test/
+
+# Disk images & large binary archives
+*.vhdx
+*.vhd
+*.img
+*.img.gz
+*.vmdk
+
+# Private / environment files
+*.ovpn
+*.conf
+*.key
+*.pem
+.env
+*.local.json
+
+# OS / Editor noise
+Thumbs.db
+.DS_Store
+.vscode/
